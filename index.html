@@ -1,0 +1,242 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Om Bute (ozz) / Portfolio</title>
+  <meta name="description" content="Frontend Developer & Creative based in Nagpur. Building digital experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Boot Screen Overlay -->
+  <div id="boot-screen">
+    <div class="boot-text">
+      <div>> INITIALIZING CORE SYSTEMS...</div>
+      <div>> LOADING ASSETS...</div>
+      <div id="boot-log"></div>
+    </div>
+  </div>
+
+  <canvas id="cosmos-canvas"></canvas>
+
+  <div class="page">
+    <!-- Sidebar / Profile Logic -->
+    <aside class="sidebar">
+      <div class="avatar-container">
+        <!-- Placeholder for now, user can replace with img later -->
+        <div class="avatar-placeholder">O</div>
+        <!-- <img src="profile.jpg" alt="Om Bute" style="width:100%; height:100%; object-fit:cover;" /> -->
+      </div>
+
+      <div class="profile-info">
+        <h1>Om Bute</h1>
+        <div class="profile-role">Frontend Developer · Creative</div>
+        <div class="profile-role" style="opacity: 0.6;">@ozzport</div>
+      </div>
+
+      <div class="profile-meta">
+        <div>📍 Nagpur, Maharashtra</div>
+        <div>🎓 B.Tech IoT @ SVPCET</div>
+        <div class="clock">🕒 <span id="clock-time">--:--</span> (UTC +05:30)</div>
+      </div>
+
+      <div class="contact-links" style="flex-direction: column; gap: 12px; margin-top: 12px;">
+        <div class="btn-group" style="margin-top: 0; width: 100%;">
+          <button onclick="window.print()" class="btn btn-primary" style="flex: 1;">Print Resume</button>
+          <button class="btn" style="flex: 1;" onclick="copyEmail()">Copy Email</button>
+        </div>
+
+        <div style="display: flex; gap: 16px; margin-top: 8px;">
+          <a href="https://github.com/omyaaa1" target="_blank" class="text-sm">GitHub</a>
+          <a href="https://instagram.com/" target="_blank" class="text-sm">Instagram</a>
+          <a href="https://medium.com/" target="_blank" class="text-sm">Medium</a>
+          <a href="https://linkedin.com/" target="_blank" class="text-sm">LinkedIn</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <nav class="nav">
+        <a href="#work" class="active">Overview</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Stack</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <!-- Work / Projects Section -->
+      <section id="work">
+        <div class="section-title">Selected Work</div>
+        <div class="grid">
+          <!-- Project 1 -->
+          <article class="card">
+            <div class="card-header">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div class="card-title">ozzport.v2</div>
+                <div class="text-xs font-mono" style="color: var(--muted);">2026</div>
+              </div>
+              <div class="card-desc">
+                Minimalist portfolio designed with a focus on negative space, typography, and micro-interactions. Built
+                to be lightweight and performant.
+              </div>
+            </div>
+            <div class="card-footer">
+              <div style="display: flex; gap: 8px;">
+                <span class="tag font-mono text-xs">HTML</span>
+                <span class="tag font-mono text-xs">CSS</span>
+              </div>
+              <div class="text-xs font-mono" style="display: flex; gap: 12px; color: var(--muted);">
+                <span>★ 12</span>
+                <span>⑂ 4</span>
+              </div>
+            </div>
+            <div style="margin-top: 16px;">
+              <a href="#" class="btn" style="width: 100%; font-size: 11px;">View Source</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card">
+            <div class="card-header">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div class="card-title">Content Analytics</div>
+                <div class="text-xs font-mono" style="color: var(--muted);">Active</div>
+              </div>
+              <div class="card-desc">
+                Data-driven content strategy dashboard. Tracking engagement metrics across social platforms to optimize
+                reach and viewer retention.
+              </div>
+            </div>
+            <div class="card-footer">
+              <div style="display: flex; gap: 8px;">
+                <span class="tag font-mono text-xs">Analytics</span>
+                <span class="tag font-mono text-xs">Python</span>
+              </div>
+              <div class="text-xs font-mono" style="display: flex; gap: 12px; color: var(--muted);">
+                <span>↗ 45% Growth</span>
+              </div>
+            </div>
+            <div style="margin-top: 16px;">
+              <a href="#" class="btn" style="width: 100%; font-size: 11px;">Case Study</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card">
+            <div class="card-header">
+              <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                <div class="card-title">Foundations Lab</div>
+                <div class="text-xs font-mono" style="color: var(--muted);">Learning</div>
+              </div>
+              <div class="card-desc">
+                A monorepo for C++ data structures and algorithms experiments. Implementing core CS concepts from
+                scratch.
+              </div>
+            </div>
+            <div class="card-footer">
+              <div style="display: flex; gap: 8px;">
+                <span class="tag font-mono text-xs">C++</span>
+                <span class="tag font-mono text-xs">Algorithms</span>
+              </div>
+              <div class="text-xs font-mono" style="display: flex; gap: 12px; color: var(--muted);">
+                <span>142 Commits</span>
+              </div>
+            </div>
+            <div style="margin-top: 16px;">
+              <a href="#" class="btn" style="width: 100%; font-size: 11px;">View Repo</a>
+            </div>
+          </article>
+
+          <!-- Placeholder -->
+          <article class="card"
+            style="border-style: dashed; justify-content: center; align-items: center; opacity: 0.4;">
+            <div class="text-xs font-mono">More projects loading...</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills Section (Cosmos Graph Style) -->
+      <section id="skills">
+        <div class="section-title">Activity & Stack</div>
+
+        <!-- Contribution Graph Container -->
+        <div class="contribution-graph-container">
+          <div class="graph-title">Code Frequency</div>
+          <div class="contribution-graph" id="contribution-graph"></div>
+          <div class="graph-meta">
+            <span>Less</span>
+            <div class="graph-key">
+              <div class="key-cell l0"></div>
+              <div class="key-cell l1"></div>
+              <div class="key-cell l2"></div>
+              <div class="key-cell l3"></div>
+              <div class="key-cell l4"></div>
+            </div>
+            <span>More</span>
+          </div>
+        </div>
+
+        <div class="skills-grid" style="margin-top: 24px;">
+          <div class="skill-pill">HTML5</div>
+          <div class="skill-pill">CSS3</div>
+          <div class="skill-pill">JavaScript (ES6+)</div>
+          <div class="skill-pill">C / C++</div>
+          <div class="skill-pill">Python</div>
+          <div class="skill-pill">SQL</div>
+          <div class="skill-pill">Git</div>
+          <div class="skill-pill">Node.js</div>
+          <div class="skill-pill">Premiere Pro</div>
+          <div class="skill-pill">After Effects</div>
+          <div class="skill-pill">Figma</div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about">
+        <div class="section-title">Readme.md</div>
+        <div class="card" style="cursor: default; transform: none;">
+          <div class="card-desc">
+            <p style="margin-top: 0;">
+              <span class="text-xs font-mono" style="color: var(--accent);">> whoami</span><br>
+              I am a multidisciplinary technologist focused on the intersection of clean code and creative strategy. My
+              workflow involves rigorous testing, data analysis, and iterative design.
+            </p>
+            <p>
+              <span class="text-xs font-mono" style="color: var(--accent);">> philosophy</span><br>
+              "An idiot admires complexity, a genius admires simplicity... I am an idiot." — Terry A. Davis. <br>
+              I strive to prove this wrong by building systems that are simple, robust, and scalable.
+            </p>
+            <div style="margin-top: 24px;">
+              <a href="mailto:buteom3@gmail.com" class="btn btn-primary">Ping Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer"
+        style="padding-top: 40px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px;">
+        <div style="display:flex; justify-content: space-between; align-items: center;">
+          <div class="font-mono">
+            Running v2.0.1<br>
+            © 2026 Om Bute
+          </div>
+          <div class="font-mono" style="text-align: right;">
+            System Status: <span style="color: #4ade80;">● Online</span><br>
+            Local time: <span id="footer-time">--:--</span>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
